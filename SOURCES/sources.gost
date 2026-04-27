@@ -1,0 +1,3 @@
+e8c4b2cd807b073f8e08e0366dfcbb7afed062760a75a010c90496959144ff0f  portaudio-19.7.0.tar.gz
+87b7186561169b3729e00424b21a9135adff558a8ede32820deb4746d6754449  portaudio-audacity.patch
+da093a17df1cf3b44f796a5eb94bc8f76977b62fba75d3f765ce52ced86258ef  portaudio-pkgconfig-alsa.patch

@@ -1,0 +1,66 @@
+{
+  "counts": {
+    "patches": 2,
+    "sources": 1,
+    "total": 3
+  },
+  "items": [
+    {
+      "dst_name": "portaudio-19.7.0.tar.gz",
+      "gost12": "e8c4b2cd807b073f8e08e0366dfcbb7afed062760a75a010c90496959144ff0f",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "portaudio-19.7.0.tar.gz",
+      "remote_url": "https://github.com/PortAudio/portaudio/archive/v19.7.0/portaudio-19.7.0.tar.gz",
+      "sha256": "5af29ba58bbdbb7bbcefaaecc77ec8fc413f0db6f4c4e286c40c3e1b83174fa0",
+      "size": 1462961,
+      "token": "https://github.com/PortAudio/portaudio/archive/v19.7.0/portaudio-19.7.0.tar.gz",
+      "wanted": "portaudio-19.7.0.tar.gz"
+    },
+    {
+      "dst_name": "portaudio-pkgconfig-alsa.patch",
+      "gost12": "da093a17df1cf3b44f796a5eb94bc8f76977b62fba75d3f765ce52ced86258ef",
+      "index": 0,
+      "kind": "Patch",
+      "pool_path": "portaudio-pkgconfig-alsa.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/portaudio/raw/rawhide/f/portaudio-pkgconfig-alsa.patch",
+      "sha256": "146a5e59dccf165215c70de5766f29e6b652c2a6ed9d490e33baec5c10da6b33",
+      "size": 391,
+      "token": "https://src.fedoraproject.org/rpms/portaudio/raw/rawhide/f/portaudio-pkgconfig-alsa.patch",
+      "wanted": "portaudio-pkgconfig-alsa.patch"
+    },
+    {
+      "dst_name": "portaudio-audacity.patch",
+      "gost12": "87b7186561169b3729e00424b21a9135adff558a8ede32820deb4746d6754449",
+      "index": 1,
+      "kind": "Patch",
+      "pool_path": "portaudio-audacity.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/portaudio/raw/rawhide/f/portaudio-audacity.patch",
+      "sha256": "523cc72e3179df06f25dfab50fb0310866319bc99286ae5de1b1643399011558",
+      "size": 6646,
+      "token": "https://src.fedoraproject.org/rpms/portaudio/raw/rawhide/f/portaudio-audacity.patch",
+      "wanted": "portaudio-audacity.patch"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "portaudio",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "19.7.0-1",
+    "name": "portaudio",
+    "release": "1",
+    "version": "19.7.0"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "portaudio.spec",
+    "gost12": "8f17bc9ff526156b38172cf6229550bf424b62ff16455fa420ac28b875db0db6",
+    "preprocessed_sha256": "913c18b36c3c07c2d184517d8800ab11c1c59da8e87c92777597074957f4a7ee",
+    "sha256": "7f2322b69f051791f00feb6206cb8cca4138c114f12ef7aa4af52eb484e28eb6"
+  }
+}

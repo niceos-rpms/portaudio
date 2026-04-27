@@ -1,0 +1,174 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.portaudio.com/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "portaudio",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "portaudio"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "19.7.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "7f2322b69f051791f00feb6206cb8cca4138c114f12ef7aa4af52eb484e28eb6"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "90eb5dc4103fd68873b1265329d7777aaa98211df5a4d58db0387467ee2140a6"
+        }
+      ],
+      "purl": "pkg:rpm/portaudio@19.7.0-1",
+      "type": "library",
+      "version": "19.7.0-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "5af29ba58bbdbb7bbcefaaecc77ec8fc413f0db6f4c4e286c40c3e1b83174fa0"
+        }
+      ],
+      "name": "portaudio-19.7.0.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/PortAudio/portaudio/archive/v19.7.0/portaudio-19.7.0.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "portaudio-19.7.0.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "146a5e59dccf165215c70de5766f29e6b652c2a6ed9d490e33baec5c10da6b33"
+        }
+      ],
+      "name": "portaudio-pkgconfig-alsa.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/portaudio/raw/rawhide/f/portaudio-pkgconfig-alsa.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "portaudio-pkgconfig-alsa.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "523cc72e3179df06f25dfab50fb0310866319bc99286ae5de1b1643399011558"
+        }
+      ],
+      "name": "portaudio-audacity.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/portaudio/raw/rawhide/f/portaudio-audacity.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "portaudio-audacity.patch"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.portaudio.com/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "portaudio",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "portaudio"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "19.7.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "7f2322b69f051791f00feb6206cb8cca4138c114f12ef7aa4af52eb484e28eb6"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "90eb5dc4103fd68873b1265329d7777aaa98211df5a4d58db0387467ee2140a6"
+        }
+      ],
+      "purl": "pkg:rpm/portaudio@19.7.0-1",
+      "type": "library",
+      "version": "19.7.0-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
